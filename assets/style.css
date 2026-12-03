@@ -83,7 +83,8 @@ input[type=month]{min-height:44px;max-width:180px;border:1px solid #a9bacb;borde
   gap: 24px;
 }
 .repo-support {
-  width: 240px;
+  width: max-content;
+  max-width: 100%;
   text-align: right;
 }
 .repo-star-button {
@@ -100,16 +101,28 @@ input[type=month]{min-height:44px;max-width:180px;border:1px solid #a9bacb;borde
   box-shadow: 0 0 16px #f4d58b55, inset 0 0 12px #f4d58b18;
   font-weight: 650;
   text-decoration: none;
+  transition: background-color .25s ease, box-shadow .25s ease;
 }
-.repo-star-button:hover {
+.repo-star-button:hover,
+.repo-star-button:focus-visible {
   background: #315b7a;
-  box-shadow: 0 0 24px #f4d58b88, inset 0 0 14px #f4d58b22;
+  box-shadow: 0 0 24px #f4d58b99, inset 0 0 14px #f4d58b33;
+  animation: repo-star-glow 1.6s ease-in-out infinite;
+}
+@keyframes repo-star-glow {
+  0%, 100% { box-shadow: 0 0 24px #f4d58b99, inset 0 0 14px #f4d58b33; }
+  50% { box-shadow: 0 0 40px #f4d58bcc, inset 0 0 20px #f4d58b55; }
 }
 .repo-support p {
   margin: 10px 0 0;
   color: #d1deea;
   font-size: .875rem;
   line-height: 1.6;
+  white-space: nowrap;
+}
+@media (prefers-reduced-motion: reduce) {
+  .repo-star-button { transition: none; }
+  .repo-star-button:hover, .repo-star-button:focus-visible { animation: none; }
 }
 @media (max-width: 760px) {
   .calendar-header { grid-template-columns: minmax(0, 1fr); gap: 16px; }
