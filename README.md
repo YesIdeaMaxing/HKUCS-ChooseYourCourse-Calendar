@@ -1,2 +1,5 @@
-# hku-sem2-course-calendar
-HKU 2026/27 Semester 2 course calendar for Hong Kong and Shanghai.
+# 港大 2026/27 Sem 2 港沪选课日历
+
+公开的静态课程快照，用于比较香港和上海班别的课表及考核要求。收藏保存在访客浏览器。
+
+这是非官方选课工具。正式报名、实时班别资料及课程大纲以港大选课门户为准。
