@@ -72,3 +72,6 @@ input[type=month]{min-height:44px;max-width:180px;border:1px solid #a9bacb;borde
 
 .badge.campus{margin-right:.35rem;background:#e8edf5;color:#233b61}
 .site-conflict{margin:.65rem 0;padding:.65rem .8rem;border:1px solid #d99181;border-left:4px solid #9e3521;border-radius:.4rem;background:#fff1ed;color:#782616;font-weight:650}
+
+.conflict-cell{color:#a71d24;background:#fff0f0;font-weight:650}
+.conflict-label{display:block;margin-top:4px;font-size:.85rem;font-weight:600}
